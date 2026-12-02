@@ -18,6 +18,19 @@ I'm exploring software development and strengthening my programming and problem-
 - Database: MySQL
 - Currently Learning: Data Structures & Algorithms
 
+💻 Languages & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>🌱 Currently Learning
+
+- Java
+- Data Structures & Algorithms
+- Problem Solving
+
 🔗 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/arushisaxena1308
